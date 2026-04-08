@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenClaw Pricing — Personal & Business Plans — iClaudebot</title>
+<meta name="description" content="OpenClaw setup pricing for Florida businesses. Personal from $499, Business from $2,500, Mac Mini $6,500, Managed $800/mo.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://iclaudebot.com/pricing/">
+<meta property="og:title" content="OpenClaw Pricing — Personal & Business Plans — iClaudebot">
+<meta property="og:description" content="OpenClaw setup pricing for Florida businesses. Personal from $499, Business from $2,500, Mac Mini $6,500, Managed $800/mo.">
+<meta property="og:url" content="https://iclaudebot.com/pricing/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="iClaudebot">
+<meta name="geo.region" content="US-FL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23FF6B6B'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='800' font-size='18' fill='%230a0a0a'>i</text></svg>">
+
+</head>
+<body>
+
+<nav class="navbar" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="../" class="nav-logo">
+      <svg style="width:36px;height:36px;" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="22" r="14" fill="url(#navGrad)"/>
+        <circle cx="15" cy="20" r="2.5" fill="#0a0a0f"/><circle cx="25" cy="20" r="2.5" fill="#0a0a0f"/>
+        <circle cx="15.8" cy="19.3" r="0.8" fill="#fff"/><circle cx="25.8" cy="19.3" r="0.8" fill="#fff"/>
+        <line x1="20" y1="8" x2="20" y2="13" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="20" cy="7" r="3" fill="#FF6B6B"/><circle cx="20" cy="7" r="1.5" fill="#FFB84A"/>
+        <circle cx="7" cy="20" r="3.5" fill="#FF6B6B"/><circle cx="33" cy="20" r="3.5" fill="#FF6B6B"/>
+        <path d="M16 26 Q20 29 24 26" stroke="#0a0a0f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="15" cy="35" rx="4" ry="2" fill="#CC4444"/><ellipse cx="25" cy="35" rx="4" ry="2" fill="#CC4444"/>
+        <defs><radialGradient id="navGrad" cx="0.4" cy="0.3" r="0.7"><stop offset="0%" stop-color="#FF8585"/><stop offset="100%" stop-color="#CC4444"/></radialGradient></defs>
+      </svg>
+      iClaudebot
+    </a>
+    <ul class="nav-links">
+      <li><a href="../services/">Services</a></li>
+      <li><a href="../pricing/">Pricing</a></li>
+      <li><a href="../security/">Security</a></li>
+      <li><a href="../process/">Process</a></li>
+      <li><a href="../contact/" class="nav-cta">Get Started</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMobileMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-drawer" id="mobileDrawer">
+  <a href="../">Home</a>
+  <a href="../services/">Services</a>
+  <a href="../pricing/">Pricing</a>
+  <a href="../security/">Security</a>
+  <a href="../process/">Process</a>
+  <a href="../contact/">Contact</a>
+</div>
+<main>
+<section style="position:relative;padding:100px 0 60px;overflow:hidden;">
+  <div class="hero-grid-bg" aria-hidden="true"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <nav class="breadcrumb"><a href="../">Home</a> / <span>Pricing</span></nav>
+    <div class="section-label">Pricing</div>
+    <h1>Transparent pricing.<br><em style="font-style:italic;color:var(--accent);">No surprises.</em></h1>
+    <p style="max-width:560px;font-size:18px;margin-top:20px;">Every tier includes security hardening, documentation, and handover.</p>
+
+    <div style="display:flex;align-items:center;margin:40px 0 32px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:6px;width:fit-content;">
+      <button onclick="showPricingTab('personal')" id="tab-personal" style="padding:10px 28px;border-radius:6px;border:none;cursor:pointer;font-family:var(--font-display);font-size:14px;font-weight:700;background:var(--accent);color:#0a0a0a;transition:all 0.2s;">Personal</button>
+      <button onclick="showPricingTab('business')" id="tab-business" style="padding:10px 28px;border-radius:6px;border:none;cursor:pointer;font-family:var(--font-display);font-size:14px;font-weight:700;background:transparent;color:var(--text-muted);transition:all 0.2s;">Business</button>
+    </div>
+
+    <div id="pricing-personal">
+      <div class="grid-2" style="max-width:860px;">
+        <div class="pricing-card featured"><div class="pricing-badge">Most Popular</div><div class="pricing-tier">Personal — Setup Only</div><h3>Your Machine, Running Today</h3><div class="price">$499 <span>USD</span></div><div class="price-note">Flat rate</div><ul class="pricing-features"><li>Full OpenClaw install</li><li>1 chat channel</li><li>AI model configured</li><li>2–3 skills</li><li>Web Control UI</li><li>30-min walkthrough</li><li>Quick-start guide</li></ul><a href="../contact/" class="btn-primary" style="justify-content:center;width:100%;">Get Started →</a></div>
+        <div class="pricing-card" style="border-color:var(--gold);background:linear-gradient(160deg,rgba(255,184,74,0.05),var(--surface));"><div class="pricing-badge" style="background:var(--gold);">Premium</div><div class="pricing-tier" style="color:var(--gold);">Mac Mini M4 Bundle</div><h3>Plug In. It Works.</h3><div class="price">$6,500 <span>USD</span></div><div class="price-note">Includes hardware</div><ul class="pricing-features"><li>Mac Mini M4 (16GB)</li><li>OpenClaw pre-installed</li><li>Up to 3 channels</li><li>Full skill suite</li><li>Custom workflows</li><li>1-hour walkthrough</li><li>30 days support</li></ul><a href="../contact/" class="btn-primary" style="justify-content:center;width:100%;background:var(--gold);color:#0a0a0a;">Order Bundle →</a></div>
+      </div>
+    </div>
+
+    <div id="pricing-business" style="display:none;">
+      <div class="grid-2" style="max-width:860px;">
+        <div class="pricing-card"><div class="pricing-tier">Starter</div><h3>Essential Deployment</h3><div class="price">$2,500 <span>USD</span></div><div class="price-note">One-time</div><ul class="pricing-features"><li>Full installation</li><li>Security hardening</li><li>Up to 2 integrations</li><li>Admin docs</li><li>14-day hypercare</li></ul><a href="../contact/" class="btn-primary" style="justify-content:center;width:100%;">Get Started →</a></div>
+        <div class="pricing-card featured"><div class="pricing-badge">Recommended</div><div class="pricing-tier">Business</div><h3>Full Deployment</h3><div class="price">$4,500 <span>USD</span></div><div class="price-note">One-time</div><ul class="pricing-features"><li>Everything in Starter</li><li>Up to 5 integrations</li><li>Multi-agent config</li><li>Custom workflows</li><li>Team onboarding</li><li>30-day hypercare</li></ul><a href="../contact/" class="btn-primary" style="justify-content:center;width:100%;">Get Started →</a></div>
+      </div>
+      <div class="grid-2" style="max-width:860px;margin-top:20px;">
+        <div class="pricing-card"><div class="pricing-tier" style="color:var(--teal);">Managed Support</div><h3>Monthly Retainer</h3><div class="price">$800 <span>USD/mo</span></div><div class="price-note">After any deployment</div><ul class="pricing-features"><li>Monthly maintenance</li><li>Update management</li><li>OAuth monitoring</li><li>Drift repair</li><li>Priority support</li></ul><a href="../contact/" class="btn-outline" style="justify-content:center;width:100%;">Add to Deployment →</a></div>
+        <div class="pricing-card" style="border-color:var(--teal);"><div class="pricing-badge" style="background:var(--teal);">Custom</div><div class="pricing-tier" style="color:var(--teal);">Enterprise</div><h3>Custom Scope</h3><div class="price" style="font-size:32px;">Contact Us</div><div class="price-note">Scoped to requirements</div><ul class="pricing-features"><li>Multi-agent orchestration</li><li>Compliance governance</li><li>Multi-site deployment</li><li>Phased rollout</li><li>SLA tiers</li><li>Dedicated contact</li></ul><a href="../contact/" class="btn-outline" style="justify-content:center;width:100%;">Contact Us →</a></div>
+      </div>
+    </div>
+
+    <h3 style="margin:64px 0 24px;font-size:24px;">What's included</h3>
+    <div class="pricing-includes">
+      <div class="pricing-table-header"><div>Feature</div><div>Starter</div><div>Business</div><div>Managed</div><div>Enterprise</div></div>
+      <div class="pricing-table-row"><div>OpenClaw installation</div><div class="check-yes">✓</div><div class="check-yes">✓</div><div class="check-yes">✓</div><div class="check-yes">✓</div></div>
+      <div class="pricing-table-row"><div>Security hardening</div><div class="check-yes">✓</div><div class="check-yes">✓</div><div class="check-yes">✓</div><div class="check-yes">✓</div></div>
+      <div class="pricing-table-row"><div>Integrations</div><div>Up to 2</div><div>Up to 5</div><div class="check-partial">Maint.</div><div>Custom</div></div>
+      <div class="pricing-table-row"><div>Multi-agent</div><div class="check-no">—</div><div class="check-yes">✓</div><div class="check-partial">Scoped</div><div class="check-yes">✓</div></div>
+      <div class="pricing-table-row"><div>Documentation</div><div class="check-yes">✓</div><div class="check-yes">✓</div><div class="check-yes">✓</div><div class="check-yes">✓</div></div>
+      <div class="pricing-table-row"><div>Team onboarding</div><div class="check-no">—</div><div class="check-yes">✓</div><div class="check-no">—</div><div class="check-yes">✓</div></div>
+      <div class="pricing-table-row"><div>Priority support</div><div class="check-no">—</div><div class="check-no">—</div><div class="check-yes">✓</div><div class="check-yes">✓</div></div>
+      <div class="pricing-table-row"><div>SLA</div><div class="check-no">—</div><div class="check-no">—</div><div class="check-no">—</div><div class="check-yes">✓</div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="../" class="nav-logo" style="margin-bottom:4px;display:inline-flex;">
+          <svg style="width:36px;height:36px;" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="20" cy="22" r="14" fill="url(#ftGrad)"/>
+        <circle cx="15" cy="20" r="2.5" fill="#0a0a0f"/><circle cx="25" cy="20" r="2.5" fill="#0a0a0f"/>
+        <circle cx="15.8" cy="19.3" r="0.8" fill="#fff"/><circle cx="25.8" cy="19.3" r="0.8" fill="#fff"/>
+        <line x1="20" y1="8" x2="20" y2="13" stroke="#FF6B6B" stroke-width="2" stroke-linecap="round"/>
+        <circle cx="20" cy="7" r="3" fill="#FF6B6B"/><circle cx="20" cy="7" r="1.5" fill="#FFB84A"/>
+        <circle cx="7" cy="20" r="3.5" fill="#FF6B6B"/><circle cx="33" cy="20" r="3.5" fill="#FF6B6B"/>
+        <path d="M16 26 Q20 29 24 26" stroke="#0a0a0f" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        <ellipse cx="15" cy="35" rx="4" ry="2" fill="#CC4444"/><ellipse cx="25" cy="35" rx="4" ry="2" fill="#CC4444"/>
+        <defs><radialGradient id="ftGrad" cx="0.4" cy="0.3" r="0.7"><stop offset="0%" stop-color="#FF8585"/><stop offset="100%" stop-color="#CC4444"/></radialGradient></defs>
+      </svg>
+          iClaudebot
+        </a>
+        <p>OpenClaw installation, security hardening, integrations, and ongoing support for Florida businesses. Secure deployments that run like infrastructure, not demos.</p>
+        <div style="margin-top:14px;display:flex;flex-direction:column;gap:6px;">
+          <a href="tel:+13050000000" style="font-family:var(--font-mono);font-size:13px;color:var(--accent);text-decoration:none;">📞 +1 (305) 000-0000</a>
+          <a href="mailto:hello@iclaudebot.com" style="font-family:var(--font-mono);font-size:13px;color:var(--text-muted);text-decoration:none;">✉️ hello@iclaudebot.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="../services/">Business Deployment</a>
+        <a href="../personal/">Personal Setup</a>
+        <a href="../pricing/">Pricing</a>
+        <a href="../security/">Security</a>
+      </div>
+      <div class="footer-col">
+        <h4>Industries</h4>
+        <a href="../law-firms/">Law Firms</a>
+        <a href="../real-estate/">Real Estate</a>
+        <a href="../dental-offices/">Dental Offices</a>
+        <a href="../contractors/">Contractors</a>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="../process/">How We Work</a>
+        <a href="../contact/">Contact</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="../terms/">Terms of Service</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 iClaudebot / Barrana.ai — Serving Florida Businesses &middot; OpenClaw Setup Service</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMobileMenu(){
+  document.querySelector('.hamburger').classList.toggle('active');
+  document.getElementById('mobileDrawer').classList.toggle('open');
+}
+function toggleFaq(btn){
+  const answer=btn.nextElementSibling;
+  const icon=btn.querySelector('.faq-icon');
+  const isOpen=answer.classList.contains('open');
+  document.querySelectorAll('.faq-answer').forEach(a=>a.classList.remove('open'));
+  document.querySelectorAll('.faq-icon').forEach(i=>i.textContent='+');
+  if(!isOpen){answer.classList.add('open');icon.textContent='−';}
+}
+</script>
+<script>
+function showPricingTab(tab){
+  document.getElementById('pricing-personal').style.display=tab==='personal'?'block':'none';
+  document.getElementById('pricing-business').style.display=tab==='business'?'block':'none';
+  var p=document.getElementById('tab-personal'),b=document.getElementById('tab-business');
+  if(tab==='personal'){p.style.background='var(--accent)';p.style.color='#0a0a0a';b.style.background='transparent';b.style.color='var(--text-muted)';}
+  else{b.style.background='var(--accent)';b.style.color='#0a0a0a';p.style.background='transparent';p.style.color='var(--text-muted)';}
+}
+</script>
+</body>
+</html>

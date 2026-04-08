@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Sitemap: https://iclaudebot.com/sitemap.xml
+Disallow: /thank-you
+Disallow: /confirmation
+
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+User-agent: SemrushBot
+Crawl-delay: 10
